@@ -1,0 +1,262 @@
+[
+  {
+    "id": "01-felt-flow",
+    "group": "new",
+    "number": 1,
+    "badge": "Новый флагман",
+    "title": "Войлок и поток",
+    "subtitle": "Тембр «Утреннего войлока» + грув «Деревянного потока»",
+    "timing": "variants/01-felt-flow/timing.json",
+    "meta": {
+      "key": "B minor / D major (Bm9 – Gmaj9 – Dmaj9 – A6)",
+      "instrumentsSupport": "Живой грув: контрабас, мягкий кахон, деревянный рим-клик, 8-е щётки и войлочные аккорды на 2-ю и 4-ю доли (1-я доля открыта)",
+      "instrumentsPlayer": "Гибрид войлочного пианино и палисандровой маримбы (тёплое дерево + бархатный молоточек)",
+      "character": "Собран по отзыву Юрия: любимый тёплый тембр «Утреннего войлока» поверх живого, не-дронового грува «Деревянного потока».",
+      "difficulty": "Идеальная читаемость: 1-я доля таргета звучит свободно и однозначно, фон качает сам по себе",
+      "sourceLicense": "100% original procedural physical-modeling synthesis (src/generate_variants.py); clear rights for publication."
+    },
+    "audioMetrics": {
+      "peak_dbfs": -4.12,
+      "rms_dbfs": -17.61,
+      "mono_rms_ratio": 0.993,
+      "phone_300_8k_target_margin_db": 9.78,
+      "beat1_clarity_margin_db": 10.61,
+      "support_rhythm_cv": 0.301,
+      "above_8khz_rel_db": -41.12
+    }
+  },
+  {
+    "id": "02-morning-felt",
+    "group": "new",
+    "number": 2,
+    "badge": "Исправлена 1-я доля",
+    "title": "Утренний войлок (v2)",
+    "subtitle": "Войлочное пианино и маримба — чистая 1-я доля",
+    "timing": "variants/02-morning-felt/timing.json",
+    "meta": {
+      "key": "B minor / D major (Bm9 – Gmaj9 – Dmaj9 – A6)",
+      "instrumentsSupport": "Дышащее войлочное пианино (перебор с 2-й доли, без удара в 1-ю), контрабас, мягкий кахон и 8-е щётки",
+      "instrumentsPlayer": "Акустическая палисандровая маримба (1-я нота звучит в свободном пространстве)",
+      "character": "Тот самый любимый камерный войлок, но аккорд опоры больше не маскирует 1-ю долю игрока.",
+      "difficulty": "Очень ясный вход: с первого прослушивания слышно, что на 1-ю долю нужно нажимать",
+      "sourceLicense": "100% original procedural physical-modeling synthesis (src/generate_variants.py); clear rights for publication."
+    },
+    "audioMetrics": {
+      "peak_dbfs": -4.74,
+      "rms_dbfs": -17.64,
+      "mono_rms_ratio": 0.995,
+      "phone_300_8k_target_margin_db": 9.47,
+      "beat1_clarity_margin_db": 11.62,
+      "support_rhythm_cv": 0.243,
+      "above_8khz_rel_db": -43.32
+    }
+  },
+  {
+    "id": "03-wooden-flow",
+    "group": "new",
+    "number": 3,
+    "badge": "Фаворит по задаче",
+    "title": "Деревянный поток (v2)",
+    "subtitle": "Акустическая маримба и живой деревянный грув",
+    "timing": "variants/03-wooden-flow/timing.json",
+    "meta": {
+      "key": "E minor / G major (Em9 – Cmaj9 – Gmaj9 – D6/9)",
+      "instrumentsSupport": "Тёплый контрабас, кахон, деревянный рим-клик, 8-е щётки, мягкий гитарный штрих и бархатный пэд",
+      "instrumentsPlayer": "Тёплая акустическая маримба (богатая деревянная середина + длинный резонанс 1-й доли)",
+      "character": "Эталон по игровой задаче: живой телесный поток, который звучит полноценно и сам по себе, и вместе с тапами.",
+      "difficulty": "Максимально интуитивная опора: сразу втягивает в ритм без подсказок",
+      "sourceLicense": "100% original procedural physical-modeling synthesis (src/generate_variants.py); clear rights for publication."
+    },
+    "audioMetrics": {
+      "peak_dbfs": -4.75,
+      "rms_dbfs": -17.6,
+      "mono_rms_ratio": 0.996,
+      "phone_300_8k_target_margin_db": 11.53,
+      "beat1_clarity_margin_db": 13.68,
+      "support_rhythm_cv": 0.413,
+      "above_8khz_rel_db": -43.75
+    }
+  },
+  {
+    "id": "04-warm-nylon",
+    "group": "new",
+    "number": 4,
+    "badge": "Живой фон без дрона",
+    "title": "Тёплый нейлон (v2)",
+    "subtitle": "Концертная нейлоновая гитара и живой грув",
+    "timing": "variants/04-warm-nylon/timing.json",
+    "meta": {
+      "key": "A minor (Am9 – Fmaj9 – Cmaj9 – G6)",
+      "instrumentsSupport": "Подвижный контрабас, синкопированные штрихи родеса на 2-ю и 3-и доли, мягкий кахон, рим-клик и щётки",
+      "instrumentsPlayer": "Тёплая концертная нейлоновая гитара (углублённый деревянный корпус, мягкий щипок)",
+      "character": "Убрана «дроновость» фона: аккомпанемент теперь мягко качает как камерная босса-нова, а гитара поёт сверху.",
+      "difficulty": "Спокойная, живой пульс фона и чёткая 1-я нота нейлона не дают сбиться",
+      "sourceLicense": "100% original procedural physical-modeling synthesis (src/generate_variants.py); clear rights for publication."
+    },
+    "audioMetrics": {
+      "peak_dbfs": -3.75,
+      "rms_dbfs": -17.59,
+      "mono_rms_ratio": 0.995,
+      "phone_300_8k_target_margin_db": 12.38,
+      "beat1_clarity_margin_db": 16.05,
+      "support_rhythm_cv": 0.355,
+      "above_8khz_rel_db": -37.8
+    }
+  },
+  {
+    "id": "05-chamber-cinema",
+    "group": "new",
+    "number": 5,
+    "badge": "Живое пиццикато",
+    "title": "Камерное кино (v2)",
+    "subtitle": "Струнные с живым пиццикато и войлочное пианино",
+    "timing": "variants/05-chamber-cinema/timing.json",
+    "meta": {
+      "key": "D minor / F major (Dm9 – Bbmaj7 – Fmaj9 – Csus4)",
+      "instrumentsSupport": "Виолончельное пиццикато (живой пульс на доли), дыхание струнных с мягким входом и фортепианное арпеджио внизу",
+      "instrumentsPlayer": "Войлочное пианино в светлом верхнем регистре (ясная атака и чистый воздух на 1-й доле)",
+      "character": "Вместо статичного гула струнные дышат вместе с живым виолончельным пиццикато — киношно и ритмично без ударных.",
+      "difficulty": "Умеренно-спокойная: пиццикато держит ясный пульс, а 1-я нота пианино всегда на виду",
+      "sourceLicense": "100% original procedural physical-modeling synthesis (src/generate_variants.py); clear rights for publication."
+    },
+    "audioMetrics": {
+      "peak_dbfs": -3.81,
+      "rms_dbfs": -17.61,
+      "mono_rms_ratio": 0.991,
+      "phone_300_8k_target_margin_db": 9.8,
+      "beat1_clarity_margin_db": 14.15,
+      "support_rhythm_cv": 0.267,
+      "above_8khz_rel_db": -35.74
+    }
+  },
+  {
+    "id": "legacy-01-chamber-duet",
+    "group": "legacy",
+    "number": 1,
+    "badge": "Отмечен Юрием · исправлен",
+    "title": "Камерный дуэт",
+    "subtitle": "Точная мелодия прежней версии — теперь с раздельными дорожками",
+    "timing": "variants/legacy-01-chamber-duet/timing.json",
+    "meta": {
+      "key": "E minor / G major (Em – G – Cmaj7 – D)",
+      "instrumentsSupport": "Живой камерный ансамбль: виолончель, альт (мягкое дыхание) и виолончельное пиццикато без провалов фона",
+      "instrumentsPlayer": "Тёплая классическая акустическая гитара (точная мелодия прежнего «Камерного дуэта»)",
+      "character": "Та самая мелодия «Камерного дуэта», которую Юрий выделил при прослушивании — пересобрана на честных раздельных дорожках.",
+      "difficulty": "Спокойная: фон больше не пропадает при игре, каждый тап звучит точной нотой гитары",
+      "sourceLicense": "100% original procedural physical-modeling synthesis (src/generate_variants.py); clear rights for publication."
+    },
+    "audioMetrics": {
+      "peak_dbfs": -4.25,
+      "rms_dbfs": -17.43,
+      "mono_rms_ratio": 0.992,
+      "phone_300_8k_target_margin_db": 12.05,
+      "beat1_clarity_margin_db": 14.34,
+      "support_rhythm_cv": 0.294,
+      "above_8khz_rel_db": -40.38
+    }
+  },
+  {
+    "id": "legacy-02-warm-keys",
+    "group": "legacy",
+    "number": 2,
+    "badge": "Исправлен фон",
+    "title": "Тёплые клавиши",
+    "subtitle": "Прежняя мелодия в Bbm — без провалов сопровождения",
+    "timing": "variants/legacy-02-warm-keys/timing.json",
+    "meta": {
+      "key": "Bb minor (Bbm7 – Gbmaj7 – Ebm7 – F7)",
+      "instrumentsSupport": "Тёплый контрабас, мягкий грув родеса на 2-ю и 4-ю доли, деликатный кахон и 8-е щётки",
+      "instrumentsPlayer": "Бархатное электропиано (точная мелодия прежних «Тёплых клавиш»)",
+      "character": "Оригинальная мелодия и гармония из прежней сборки, но с живым непрерывным сопровождением и точными нотами на тапе.",
+      "difficulty": "Спокойная: мягкие клавиши легко считываются, 1-я доля полностью открыта",
+      "sourceLicense": "100% original procedural physical-modeling synthesis (src/generate_variants.py); clear rights for publication."
+    },
+    "audioMetrics": {
+      "peak_dbfs": -5.65,
+      "rms_dbfs": -17.56,
+      "mono_rms_ratio": 0.996,
+      "phone_300_8k_target_margin_db": 11.0,
+      "beat1_clarity_margin_db": 13.86,
+      "support_rhythm_cv": 0.265,
+      "above_8khz_rel_db": -46.56
+    }
+  },
+  {
+    "id": "legacy-03-nylon-guitar",
+    "group": "legacy",
+    "number": 3,
+    "badge": "Исправлен фон",
+    "title": "Нейлоновая гитара",
+    "subtitle": "Прежняя мелодия в Bbm — тёплая гитара и цельный фон",
+    "timing": "variants/legacy-03-nylon-guitar/timing.json",
+    "meta": {
+      "key": "Bb minor (Bbm7 – Gbmaj7 – Ebm7 – F7)",
+      "instrumentsSupport": "Подвижный акустический бас, мягкие штрихи клавиш на 2-ю и 3-и доли, кахон, рим-клик и щётки",
+      "instrumentsPlayer": "Классическая нейлоновая гитара (точная мелодия прежней «Нейлоновой гитары»)",
+      "character": "Та же узнаваемая мелодия в Bbm на нейлоновой гитаре, но теперь сопровождение не обрывается во время игры.",
+      "difficulty": "Спокойная, естественный щипок хорошо читается в моно и на телефоне",
+      "sourceLicense": "100% original procedural physical-modeling synthesis (src/generate_variants.py); clear rights for publication."
+    },
+    "audioMetrics": {
+      "peak_dbfs": -3.17,
+      "rms_dbfs": -17.59,
+      "mono_rms_ratio": 0.995,
+      "phone_300_8k_target_margin_db": 9.99,
+      "beat1_clarity_margin_db": 15.85,
+      "support_rhythm_cv": 0.289,
+      "above_8khz_rel_db": -39.22
+    }
+  },
+  {
+    "id": "legacy-04-soft-piano",
+    "group": "legacy",
+    "number": 4,
+    "badge": "Исправлен фон",
+    "title": "Мягкое пианино",
+    "subtitle": "Прежняя мелодия в Bbm — живая фортепианная опора",
+    "timing": "variants/legacy-04-soft-piano/timing.json",
+    "meta": {
+      "key": "Bb minor (Bbm7 – Gbmaj7 – Ebm7 – F7)",
+      "instrumentsSupport": "Левая рука мягкого пианино (живой перебор без удара в 1-ю долю), тёплый контрабас и деликатная щётка",
+      "instrumentsPlayer": "Мягкое войлочное пианино (точная мелодия прежнего «Мягкого пианино»)",
+      "character": "Камерное пианино из прежней сборки, полностью избавленное от провалов музыки в игровом режиме.",
+      "difficulty": "Спокойная, тёплый фортепианный диалог с чистой 1-й долей",
+      "sourceLicense": "100% original procedural physical-modeling synthesis (src/generate_variants.py); clear rights for publication."
+    },
+    "audioMetrics": {
+      "peak_dbfs": -4.54,
+      "rms_dbfs": -17.62,
+      "mono_rms_ratio": 0.993,
+      "phone_300_8k_target_margin_db": 10.67,
+      "beat1_clarity_margin_db": 12.99,
+      "support_rhythm_cv": 0.225,
+      "above_8khz_rel_db": -40.73
+    }
+  },
+  {
+    "id": "legacy-05-evening-jazz",
+    "group": "legacy",
+    "number": 5,
+    "badge": "Исправлен фон",
+    "title": "Вечерний джаз",
+    "subtitle": "Прежняя джазовая мелодия в Fmaj7 — с шагающим басом и щётками",
+    "timing": "variants/legacy-05-evening-jazz/timing.json",
+    "meta": {
+      "key": "F major (Fmaj7 – Dm7 – Bbmaj7 – C9)",
+      "instrumentsSupport": "Шагающий контрабас, мягкие джазовые щётки и деликатный аккордовый компинг на 2-ю и 3-и доли",
+      "instrumentsPlayer": "Тёплые вечерние джазовые клавиши (точная мелодия прежнего «Вечернего джаза»)",
+      "character": "Тёплый лаунж-джаз из прежней сборки: шагающий бас и щётки держат цельный свинг, пока игрок ведёт мелодию.",
+      "difficulty": "Очень приятный джазовый пульс, 1-я нота мелодии читается с первого такта",
+      "sourceLicense": "100% original procedural physical-modeling synthesis (src/generate_variants.py); clear rights for publication."
+    },
+    "audioMetrics": {
+      "peak_dbfs": -5.72,
+      "rms_dbfs": -17.58,
+      "mono_rms_ratio": 0.996,
+      "phone_300_8k_target_margin_db": 12.38,
+      "beat1_clarity_margin_db": 16.36,
+      "support_rhythm_cv": 0.236,
+      "above_8khz_rel_db": -45.31
+    }
+  }
+]
